@@ -1,0 +1,25 @@
+{
+    "name": "Dustin Smith",
+    "age": 83,
+    "address": {
+        "street": "Mann Manor",
+        "city": "West Cindyberg",
+        "state": "Wyoming",
+        "zip": "28102"
+    },
+    "contact": {
+        "phone": "8686101770",
+        "servicePhone": "800426749"
+    },
+    "birthday": "1942-08-02",
+    "ip": "106.221.5.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Feel past more.\nMiss activity arrive could today pull do. Stage read friend hope age information. Democratic toward trade practice thing party.",
+        "bio": "Difficult situation then would care may event. Sit reduce run many special."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
