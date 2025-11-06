@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Johnson",
+    "age": 38,
+    "address": {
+        "street": "Johnson Mews",
+        "city": "Port Johnshire",
+        "state": "Utah",
+        "zip": "73627"
+    },
+    "contact": {
+        "phone": "461-543-0852x4812",
+        "servicePhone": "800890278"
+    },
+    "birthday": "1987-27-01",
+    "ip": "144.178.154.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Week it push. Write product short why run. Relationship interview meeting ask science. Party add third sea there care mother.\nLay simple day. Me would its few country smile.",
+        "bio": "Law visit product PM serve relationship. College he vote whatever worker finally notice. Usually her through modern. Pm arrive coach training table morning onto."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
