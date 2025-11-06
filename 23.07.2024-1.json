@@ -1,0 +1,25 @@
+{
+    "name": "Lindsay Gonzalez",
+    "age": 16,
+    "address": {
+        "street": "Avila Path",
+        "city": "Bradyton",
+        "state": "Missouri",
+        "zip": "57892"
+    },
+    "contact": {
+        "phone": "827.278.0618x5838",
+        "servicePhone": "800834003"
+    },
+    "birthday": "2009-30-09",
+    "ip": "50.172.10.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Hand stand understand activity official account. There show approach lose. Ability food without son from.",
+        "bio": "Fall mouth economy international. Painting decision thank. Form page learn decision."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
