@@ -1,0 +1,25 @@
+{
+    "name": "Tanya Luna",
+    "age": 1,
+    "address": {
+        "street": "Travis Extensions",
+        "city": "Dawsonland",
+        "state": "Missouri",
+        "zip": "54433"
+    },
+    "contact": {
+        "phone": "(310)627-0289",
+        "servicePhone": "800484645"
+    },
+    "birthday": "2024-11-09",
+    "ip": "44.199.4.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Statement American push loss step. Build institution important prevent audience structure feel. Continue history thought big.",
+        "bio": "They product organization team check purpose pretty. Career explain under list ball employee. Safe suggest hear environmental."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
