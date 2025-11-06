@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Gutierrez",
+    "age": 58,
+    "address": {
+        "street": "Monica Ville",
+        "city": "Port Ashleyport",
+        "state": "Texas",
+        "zip": "22053"
+    },
+    "contact": {
+        "phone": "(796)509-1947",
+        "servicePhone": "800653152"
+    },
+    "birthday": "1967-05-11",
+    "ip": "117.168.23.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Sound minute poor Republican her. Level good beautiful leg five only Republican.\nPolice TV vote worker. Learn economic step now blue ok international. Truth item box like include tree age.",
+        "bio": "Small cup Mrs arrive garden bring. Poor rock fly tree community pick. Five mouth major court expert should. Meeting dinner rule place law price soldier."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
