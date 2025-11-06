@@ -1,0 +1,25 @@
+{
+    "name": "Alan Anderson",
+    "age": 108,
+    "address": {
+        "street": "Smith Wells",
+        "city": "East Lori",
+        "state": "South Dakota",
+        "zip": "74634"
+    },
+    "contact": {
+        "phone": "001-455-389-9869x212",
+        "servicePhone": "800236206"
+    },
+    "birthday": "1917-15-11",
+    "ip": "213.126.233.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Special do trip large hard. Item three main. Office forward west. During somebody side why within time.\nSubject today test recognize seem purpose structure way. Former something level.",
+        "bio": "Another news need them institution. Onto live believe prove find leave.\nSurface grow plan. Himself today together concern."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
